@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nature Nate's Tree Service · Tree Trimming & Removal in Riverview, FL</title>
+<meta name="description" content="Tree trimming, removal and cleanup in Riverview and nearby. Fair prices, before and after photos on every job. 4.8 stars on Google.">
+<meta name="theme-color" content="#13261a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#13261a;--ink2:#1b3524;--aq:#7ccf5a;--aq2:#b8eb9e;--txt:#0e1a26;--mut:#5b6b7b;--bg:#f4f8fb;--card:#fff;--line:#e2eaf1;--ok:#1fbf75}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--txt);background:var(--bg);line-height:1.5;padding-bottom:84px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:rgba(19,38,26,.93);backdrop-filter:blur(10px);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.01em}
+.brand svg{width:30px;height:30px}
+.brand small{display:block;font-weight:500;font-size:11px;color:var(--aq2);letter-spacing:.08em;text-transform:uppercase}
+.nav a.call{background:var(--aq);color:var(--ink);font-weight:700;padding:9px 14px;border-radius:999px;font-size:14px}
+.hero{background:radial-gradient(120% 90% at 80% 0%,#2f5a36 0%,var(--ink) 60%);color:#fff;padding:44px 0 56px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-80px;bottom:-120px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(124,207,90,.3),transparent 65%)}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15)}
+.badge i{width:9px;height:9px;border-radius:50%;background:#999}
+.badge.open i{background:var(--ok);box-shadow:0 0 0 4px rgba(31,191,117,.25)}
+.badge.closed i{background:#ff6b6b}
+h1{font-size:clamp(34px,9vw,58px);line-height:1.03;letter-spacing:-.03em;margin:18px 0 14px;font-weight:800}
+h1 span{color:var(--aq)}
+.lead{font-size:17px;color:#cfe0d2;max-width:520px}
+.stars{display:flex;align-items:center;gap:8px;margin-top:16px;font-size:14px;color:#cfe0d2}
+.stars b{color:#ffc94d;letter-spacing:2px;font-size:16px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;position:relative;z-index:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;border-radius:14px;padding:15px 20px;font-size:16px;border:0;cursor:pointer}
+.btn.pri{background:var(--aq);color:var(--ink)}
+.btn.sec{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.2)}
+.btn svg{width:18px;height:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{font-size:13px;padding:6px 11px;border-radius:999px;background:rgba(124,207,90,.12);color:var(--aq2);border:1px solid rgba(124,207,90,.25)}
+section{padding:56px 0}
+h2{font-size:clamp(26px,6vw,36px);letter-spacing:-.02em;line-height:1.1;margin-bottom:8px}
+.sub{color:var(--mut);margin-bottom:26px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.svc .ic{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#eef9e8,#d6f0c8);display:grid;place-items:center;margin-bottom:12px}
+.svc .ic svg{width:24px;height:24px;stroke:var(--ink);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:17px;margin-bottom:4px}
+.svc p{color:var(--mut);font-size:14.5px}
+.svc .q{margin-top:10px;font-weight:700;font-size:13px;color:#3c8a22}
+.how{background:var(--ink);color:#fff}
+.how .sub{color:#b3c7b7}
+.steps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.step{background:var(--ink2);border:1px solid #2a4a33;border-radius:18px;padding:20px}
+.step b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--aq);color:var(--ink);font-size:14px;margin-bottom:10px}
+.step h3{font-size:16px;margin-bottom:4px}.step p{color:#b3c7b7;font-size:14px}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.rev .s{color:#ffb400;letter-spacing:2px}
+.rev p{margin:8px 0;font-size:15px}
+.rev small{color:var(--mut)}
+.areas{display:flex;flex-wrap:wrap;gap:8px}
+.areas span{background:var(--card);border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-size:14px;font-weight:500}
+.quote{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 20px 50px -30px rgba(19,38,26,.35)}
+label{display:block;font-size:13px;font-weight:600;color:var(--mut);margin:12px 0 6px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#fbfdff}
+textarea{min-height:84px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.quote .btn{width:100%;margin-top:16px}
+.note{font-size:13px;color:var(--mut);margin-top:10px;text-align:center}
+.hours{display:grid;gap:6px;font-size:15px}
+.hours div{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:6px 0}
+.hours .today{font-weight:700;color:#3c8a22}
+.cols{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+footer{background:var(--ink);color:#b3c7b7;padding:34px 0 40px;font-size:14px}
+footer b{color:#fff}
+.demo{margin-top:14px;font-size:12px;color:#7d9583}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.bar a{flex:1;justify-content:center}
+.bar .btn.sec{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+@media(min-width:900px){.bar{display:none}body{padding-bottom:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#top"><svg viewBox="0 0 32 32"><path d="M16 3l7 10h-4l6 8H7l6-8H9z" fill="#7ccf5a"/><rect x="14.5" y="21" width="3" height="7" rx="1" fill="#c9a26b"/></svg><div>Nature Nate's<small>Tree Service</small></div></a>
+  <a class="call" href="tel:+18134535743">Call now</a>
+</div></header>
+
+<div class="hero" id="top"><div class="wrap">
+  <span class="badge" id="badge"><i></i><span id="badgeTxt">Checking hours…</span></span>
+  <h1>Trees trimmed. Yard <span>cleaned up</span>. Done right.</h1>
+  <p class="lead">Tree trimming, removal and planting in Riverview and nearby. Fair prices, on time, and your yard left cleaner than we found it.</p>
+  <div class="stars"><b>★★★★★</b> 4.8 on Google · 19 reviews</div>
+  <div class="ctas">
+    <a class="btn pri" href="tel:+18134535743"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>(813) 453-5743</a>
+    <a class="btn sec" href="#quote">Get a free quote</a>
+  </div>
+  <div class="chips"><span>Free quotes</span><span>Before & after photos</span><span>Storm cleanup</span></div>
+</div></div>
+
+<section><div class="wrap">
+  <h2>What we do</h2>
+  <p class="sub">Text us a photo of the tree and we'll send you a fair price.</p>
+  <div class="grid">
+    <div class="svc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M6 20l12-12M14 4l6 6M4 14l6 6"/></svg></div><h3>Tree Trimming</h3><p>Shaping, thinning and cutting back limbs off your roof, fence and driveway. Healthier trees, cleaner look.</p><div class="q">Free quote</div></div>
+    <div class="svc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l6 9h-4l4 6H6l4-6H6z"/><path d="M4 21h16"/></svg></div><h3>Tree Removal</h3><p>Dead, leaning or problem trees taken down safely, start to finish.</p><div class="q">Free quote</div></div>
+    <div class="svc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></div><h3>Storm Cleanup</h3><p>Fallen trees and limbs after a storm or hurricane. We respond fast.</p><div class="q">Call us</div></div>
+    <div class="svc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21V11M12 11c0-4 3-7 7-7 0 4-3 7-7 7zM12 14c0-3-2-5-5-5 0 3 2 5 5 5z"/></svg></div><h3>Tree Planting</h3><p>New trees picked and planted right, like magnolias and palms.</p><div class="q">Ask about it</div></div>
+    <div class="svc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 20V9l6-5 6 5v11"/></svg></div><h3>Full Cleanup</h3><p>Every branch and leaf hauled off. Customers say we clean up more than we found.</p><div class="q">Included</div></div>
+    <div class="svc"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg></div><h3>Before & After Photos</h3><p>We photograph every job so you can see exactly what got done.</p><div class="q">Every job</div></div>
+  </div>
+</div></section>
+
+<section class="how"><div class="wrap">
+  <h2>How it works</h2>
+  <p class="sub">Simple, fair and no surprises.</p>
+  <div class="steps">
+    <div class="step"><b>1</b><h3>Send a photo</h3><p>Text a picture of the tree and tell us what you need.</p></div>
+    <div class="step"><b>2</b><h3>Get a fair price</h3><p>Quick quote, usually less than the big companies.</p></div>
+    <div class="step"><b>3</b><h3>Done and cleaned up</h3><p>On time, job done right, yard left spotless.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>What customers say</h2>
+  <p class="sub">4.8 stars from 19 reviews on Google.</p>
+  <div class="grid">
+    <div class="rev"><div class="s">★★★★★</div><p>"He always takes pictures of the before and after, which I appreciate."</p><small>Google review</small></div>
+    <div class="rev"><div class="s">★★★★★</div><p>"They were much more reasonably priced than others."</p><small>Google review</small></div>
+    <div class="rev"><div class="s">★★★★★</div><p>"Did exactly what he said they'd do, and cleaned up more than just the debris they created."</p><small>Google review</small></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap cols">
+  <div>
+    <h2>Areas we serve</h2>
+    <p class="sub">Tree work all around:</p>
+    <div class="areas"><span>Riverview</span><span>Brandon</span><span>Gibsonton</span><span>Apollo Beach</span><span>Ruskin</span><span>Wimauma</span><span>Valrico</span></div>
+    <h2 style="margin-top:34px">Hours</h2>
+    <div class="hours" id="hours"></div>
+  </div>
+  <div id="quote">
+    <h2>Get a free quote</h2>
+    <p class="sub">Fill this out and it opens a text to us. We reply fast.</p>
+    <form class="quote" id="qf">
+      <label>Your name</label><input name="n" required autocomplete="name">
+      <div class="two"><div><label>Tree type</label><input name="v" placeholder="Oak, palm, pine..." required></div><div><label>How many?</label><select name="sz"><option>1 tree</option><option>2-3 trees</option><option>4+ trees</option></select></div></div>
+      <label>What do you need?</label><select name="s"><option>Trimming</option><option>Removal</option><option>Storm cleanup</option><option>Planting</option><option>Not sure</option></select>
+      <label>Where are you? (city)</label><input name="c" placeholder="Riverview">
+      <label>Anything else?</label><textarea name="m" placeholder="Over the roof? Near power lines? Best day for you..."></textarea>
+      <button class="btn pri">Text my quote request</button>
+      <p class="note">Opens your messages app. Nothing is sent until you hit send.</p>
+    </form>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <b>Nature Nate's Tree Service</b><br>Tree trimming & removal · Riverview, FL<br><a href="tel:+18134535743">(813) 453-5743</a>
+  <div class="demo">Demo site built by Jack · Wimauma, FL</div>
+</div></footer>
+
+<div class="bar"><a class="btn pri" href="tel:+18134535743">Call now</a><a class="btn sec" href="#quote">Free quote</a></div>
+
+<script>
+const H={1:[7,19],2:[7,19],3:[7,19],4:[7,19],5:[7,19],6:[8,17],0:null};
+const DN=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const fmt=h=>{const p=h>=12?"pm":"am";return((h%12)||12)+p};
+const nowNY=()=>{const p=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date());const g=t=>p.find(x=>x.type===t).value;return{d:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(g("weekday")),h:+g("hour")%24+ +g("minute")/60}};
+function badge(){const n=nowNY(),t=H[n.d],b=document.getElementById("badge"),s=document.getElementById("badgeTxt");
+  if(t&&n.h>=t[0]&&n.h<t[1]){b.className="badge open";s.textContent="Open now · until "+fmt(t[1])}
+  else{let k=1,nd=(n.d+1)%7;if(t&&n.h<t[0]){k=0;nd=n.d}while(!H[nd]){nd=(nd+1)%7;k++}b.className="badge closed";s.textContent="Closed · opens "+(k===0?"today":k===1?"tomorrow":DN[nd])+" at "+fmt(H[nd][0])}
+  document.getElementById("hours").innerHTML=[1,2,3,4,5,6,0].map(d=>`<div class="${d===n.d?"today":""}"><span>${DN[d]}</span><span>${H[d]?fmt(H[d][0])+" – "+fmt(H[d][1]):"Closed"}</span></div>`).join("")}
+badge();setInterval(badge,60000);
+document.getElementById("qf").addEventListener("submit",e=>{e.preventDefault();const f=e.target.elements;
+  const msg=`Hi Nate! I'm ${f.n.value}. I'd like a quote for: ${f.s.value}. Tree: ${f.v.value} (${f.sz.value}).${f.c.value?" Location: "+f.c.value+".":""}${f.m.value?" "+f.m.value:""}`;
+  const ios=/iPad|iPhone|iPod/.test(navigator.userAgent);location.href="sms:+18134535743"+(ios?"&":"?")+"body="+encodeURIComponent(msg)});
+</script>
+</body>
+</html>
