@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kusina Filipina · Filipino Food Truck in Ruskin, FL</title>
+<meta name="description" content="Filipino food truck on US-41 in Ruskin. Lumpia, pancit and BBQ skewers. Open Wednesday to Saturday, 12 to 7. Text your order ahead.">
+<meta name="theme-color" content="#14234f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14234f;--ink2:#1c2f63;--aq:#fcd116;--aq2:#ffe58a;--txt:#0e1a26;--mut:#5b6b7b;--bg:#fbf8f2;--card:#fff;--line:#e2eaf1;--ok:#1fbf75}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--txt);background:var(--bg);line-height:1.5;padding-bottom:84px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:rgba(20,35,79,.94);backdrop-filter:blur(10px);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.01em}
+.brand svg{width:30px;height:30px}
+.brand small{display:block;font-weight:500;font-size:11px;color:var(--aq2);letter-spacing:.08em;text-transform:uppercase}
+.nav a.call{background:var(--aq);color:var(--ink);font-weight:700;padding:9px 14px;border-radius:999px;font-size:14px}
+.hero{background:radial-gradient(120% 90% at 80% 0%,#2a3f86 0%,var(--ink) 60%);color:#fff;padding:44px 0 56px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-80px;bottom:-120px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(206,17,38,.45),transparent 65%)}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15)}
+.badge i{width:9px;height:9px;border-radius:50%;background:#999}
+.badge.open i{background:var(--ok);box-shadow:0 0 0 4px rgba(31,191,117,.25)}
+.badge.closed i{background:#ff6b6b}
+h1{font-size:clamp(34px,9vw,58px);line-height:1.03;letter-spacing:-.03em;margin:18px 0 14px;font-weight:800}
+h1 span{color:var(--aq)}
+.lead{font-size:17px;color:#c9d8e6;max-width:520px}
+.stars{display:flex;align-items:center;gap:8px;margin-top:16px;font-size:14px;color:#c9d8e6}
+.stars b{color:#ffc94d;letter-spacing:2px;font-size:16px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;position:relative;z-index:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;border-radius:14px;padding:15px 20px;font-size:16px;border:0;cursor:pointer}
+.btn.pri{background:var(--aq);color:var(--ink)}
+.btn.sec{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.2)}
+.btn svg{width:18px;height:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{font-size:13px;padding:6px 11px;border-radius:999px;background:rgba(252,209,22,.12);color:var(--aq2);border:1px solid rgba(252,209,22,.3)}
+section{padding:56px 0}
+h2{font-size:clamp(26px,6vw,36px);letter-spacing:-.02em;line-height:1.1;margin-bottom:8px}
+.sub{color:var(--mut);margin-bottom:26px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.svc .ic{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#fff3c4,#ffe28a);display:grid;place-items:center;margin-bottom:12px}
+.svc .ic svg{width:24px;height:24px;stroke:var(--ink);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:17px;margin-bottom:4px}
+.svc p{color:var(--mut);font-size:14.5px}
+.svc .q{margin-top:10px;font-weight:700;font-size:13px;color:#ce1126}
+.how{background:var(--ink);color:#fff}
+.how .sub{color:#a9bccd}
+.steps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.step{background:var(--ink2);border:1px solid #2b4280;border-radius:18px;padding:20px}
+.step b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--aq);color:var(--ink);font-size:14px;margin-bottom:10px}
+.step h3{font-size:16px;margin-bottom:4px}.step p{color:#a9bccd;font-size:14px}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.rev .s{color:#ffb400;letter-spacing:2px}
+.rev p{margin:8px 0;font-size:15px}
+.rev small{color:var(--mut)}
+.areas{display:flex;flex-wrap:wrap;gap:8px}
+.areas span{background:var(--card);border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-size:14px;font-weight:500}
+.quote{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 20px 50px -30px rgba(11,27,43,.35)}
+label{display:block;font-size:13px;font-weight:600;color:var(--mut);margin:12px 0 6px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#fbfdff}
+textarea{min-height:84px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.quote .btn{width:100%;margin-top:16px}
+.note{font-size:13px;color:var(--mut);margin-top:10px;text-align:center}
+.hours{display:grid;gap:6px;font-size:15px}
+.hours div{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:6px 0}
+.hours .today{font-weight:700;color:#ce1126}
+.cols{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+footer{background:var(--ink);color:#a9bccd;padding:34px 0 40px;font-size:14px}
+footer b{color:#fff}
+.demo{margin-top:14px;font-size:12px;color:#6f8599}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.bar a{flex:1;justify-content:center}
+.bar .btn.sec{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+@media(min-width:900px){.bar{display:none}body{padding-bottom:0}}
+.map{border-radius:18px;overflow:hidden;border:1px solid var(--line);height:260px;margin-bottom:14px}.map iframe{width:100%;height:100%;border:0}.addr{font-weight:700;font-size:18px;margin-bottom:4px}.svc .q{color:#ce1126}</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#top"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="13" fill="#ce1126"/><path d="M16 7l2.2 5 5.3.4-4 3.5 1.2 5.2L16 18.3l-4.7 2.8 1.2-5.2-4-3.5 5.3-.4z" fill="#fcd116"/></svg><div>Kusina Filipina<small>Food Truck · Ruskin</small></div></a>
+  <a class="call" href="tel:+18132607193">Call now</a>
+</div></header>
+
+<div class="hero" id="top"><div class="wrap">
+  <span class="badge" id="badge"><i></i><span id="badgeTxt">Checking hours…</span></span>
+  <h1>Real <span>Filipino</span> food, right here in Ruskin.</h1>
+  <p class="lead">Crispy lumpia, pancit and BBQ skewers made fresh at our truck on US-41. Text your order ahead and skip the wait.</p>
+  <div class="stars"><b>★★★★☆</b> 4.4 on Google · 30 reviews</div>
+  <div class="ctas">
+    <a class="btn pri" href="#order">Text your order</a>
+    <a class="btn sec" href="#find">Where we're parked</a>
+  </div>
+  <div class="chips"><span>Wed to Sat · 12 to 7</span><span>Order ahead</span><span>Also on Uber Eats</span></div>
+</div></div>
+
+<section><div class="wrap">
+  <h2>The menu</h2>
+  <p class="sub">Fan favorites below. Ask about today's specials when you text or call.</p>
+  <div class="grid">
+    <div class="svc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 15l11-11 5 5-11 11z"/><path d="M8 11l5 5"/></svg></div><h3>Lumpia</h3><p>Golden, crispy Filipino egg rolls. The one everybody comes back for.</p><div class="q">Most popular</div></div>
+    <div class="svc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M8 9c0-2 2-2 2-4M12 9c0-2 2-2 2-4"/></svg></div><h3>Pancit</h3><p>Stir-fried noodles with veggies and meat. Classic comfort food.</p><div class="q">Great to share</div></div>
+    <div class="svc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20L20 4"/><rect x="9" y="7" width="5" height="4" rx="1" transform="rotate(-45 11.5 9)"/><rect x="13" y="3" width="5" height="4" rx="1" transform="rotate(-45 15.5 5)"/></svg></div><h3>BBQ Skewers</h3><p>Sweet and smoky Filipino-style BBQ sticks, grilled to order.</p><div class="q">Grilled fresh</div></div>
+    <div class="svc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></div><h3>Daily Specials</h3><p>Rotating plates and favorites. Text us to see what's cooking today.</p><div class="q">Ask us</div></div>
+  </div>
+</div></section>
+
+<section class="how" id="find"><div class="wrap">
+  <h2>Where to find us</h2>
+  <p class="sub">We're parked in the lot at 2131 US-41 S in Ruskin. Look for the truck, we're right there.</p>
+  <div class="map"><iframe loading="lazy" title="Map" src="https://www.google.com/maps?q=2131+S+US+Hwy+41,+Ruskin,+FL+33570&output=embed"></iframe></div>
+  <div class="addr">2131 S US Hwy 41, Ruskin, FL 33570</div>
+  <div class="ctas"><a class="btn pri" href="https://www.google.com/maps/dir/?api=1&destination=2131+S+US+Hwy+41,+Ruskin,+FL+33570" target="_blank" rel="noopener">Get directions</a><a class="btn sec" href="tel:+18132607193">Call if you can't find us</a></div>
+</div></section>
+
+<section><div class="wrap cols">
+  <div>
+    <h2>Hours</h2>
+    <p class="sub">Open Wednesday to Saturday.</p>
+    <div class="hours" id="hours"></div>
+  </div>
+  <div id="order">
+    <h2>Order ahead</h2>
+    <p class="sub">Fill this out and it opens a text to us. Pull up and it's ready.</p>
+    <form class="quote" id="qf">
+      <label>Your name</label><input name="n" required autocomplete="name">
+      <label>What do you want?</label><textarea name="o" placeholder="2 orders of lumpia, 1 pancit, 3 BBQ sticks" required></textarea>
+      <label>Pickup time</label><select name="t"><option>As soon as possible</option><option>In 30 minutes</option><option>In 1 hour</option><option>Later today</option></select>
+      <label>Anything else?</label><input name="m" placeholder="Extra sauce, party order...">
+      <button class="btn pri">Text my order</button>
+      <p class="note">Opens your messages app. Nothing is sent until you hit send.</p>
+    </form>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <b>Kusina Filipina Food Truck</b><br>2131 S US Hwy 41, Ruskin, FL<br><a href="tel:+18132607193">(813) 260-7193</a>
+  <div class="demo">Demo site built by Jack · Wimauma, FL</div>
+</div></footer>
+
+<div class="bar"><a class="btn pri" href="#order">Order ahead</a><a class="btn sec" href="tel:+18132607193">Call</a></div>
+
+<script>
+const H={3:[12,19],4:[12,19],5:[12,19],6:[12,19],0:null,1:null,2:null};
+const DN=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const fmt=h=>{const p=h>=12?"pm":"am";return((h%12)||12)+p};
+const nowNY=()=>{const p=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date());const g=t=>p.find(x=>x.type===t).value;return{d:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(g("weekday")),h:+g("hour")%24+ +g("minute")/60}};
+function badge(){const n=nowNY(),t=H[n.d],b=document.getElementById("badge"),s=document.getElementById("badgeTxt");
+  if(t&&n.h>=t[0]&&n.h<t[1]){b.className="badge open";s.textContent="Open now · until "+fmt(t[1])}
+  else{let k=1,nd=(n.d+1)%7;if(t&&n.h<t[0]){k=0;nd=n.d}while(!H[nd]){nd=(nd+1)%7;k++}b.className="badge closed";s.textContent="Closed · opens "+(k===0?"today":k===1?"tomorrow":DN[nd])+" at "+fmt(H[nd][0])}
+  document.getElementById("hours").innerHTML=[1,2,3,4,5,6,0].map(d=>`<div class="${d===n.d?"today":""}"><span>${DN[d]}</span><span>${H[d]?fmt(H[d][0])+" – "+fmt(H[d][1]):"Closed"}</span></div>`).join("")}
+badge();setInterval(badge,60000);
+document.getElementById("qf").addEventListener("submit",e=>{e.preventDefault();const f=e.target.elements;
+  const msg=`Hi Kusina Filipina! I'm ${f.n.value}. I'd like to order: ${f.o.value}. Pickup: ${f.t.value}.${f.m.value?" "+f.m.value:""}`;
+  const ios=/iPad|iPhone|iPod/.test(navigator.userAgent);location.href="sms:+18132607193"+(ios?"&":"?")+"body="+encodeURIComponent(msg)});
+</script>
+</body>
+</html>
